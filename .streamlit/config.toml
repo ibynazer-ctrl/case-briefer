@@ -1,0 +1,7 @@
+[theme]
+base = "light"
+primaryColor = "#1f3a5f"
+font = "serif"
+
+[server]
+maxUploadSize = 25

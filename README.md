@@ -1,4 +1,4 @@
-# ⚖️ Case Briefer
+# Case Briefer
 
 An AI legal research tool that turns a court opinion into a structured case brief and **checks every supporting quote against the opinion text**, so readers can see which parts of the brief are grounded in the opinion and which aren't.
 

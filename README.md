@@ -1,5 +1,7 @@
 # Case Briefer
 
+**[▶ Try the live app](https://case-briefer-ibrahim.streamlit.app/)** · search a case like *Miranda v. Arizona* and get a quote-verified brief in under a minute.
+
 An AI legal research tool that turns a court opinion into a structured case brief and **checks every supporting quote against the opinion text**, so readers can see which parts of the brief are grounded in the opinion and which aren't.
 
 > Built by Ibrahim Nazer (Indiana University Bloomington) as part of a legal-AI portfolio, alongside the Privacy Policy Analyzer and the Contract Clause Finder.
@@ -61,7 +63,7 @@ streamlit run app.py
 1. Push this repo to GitHub (the real `secrets.toml` is git-ignored, so keys never get uploaded).
 2. Go to [share.streamlit.io](https://share.streamlit.io), click **Create app**, and pick this repo with `app.py` as the main file.
 3. Under **Advanced settings → Secrets**, paste the contents of your `secrets.toml`.
-4. Deploy. Put the link at the top of this README.
+4. Deploy.
 
 ## Limitations
 

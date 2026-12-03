@@ -12,10 +12,10 @@ The biggest risk in legal AI is hallucination. Attorneys have been sanctioned fo
 
 | Mark | Meaning |
 |---|---|
-| ✅ Verified | The quote appears word for word in the opinion |
-| 🟡 Close match | Nearly identical (≥90%), usually a formatting or OCR difference |
-| ⚪ Too short | Under 6 words, too fragmentary to support the point |
-| ❌ Not found | The quote isn't in the opinion. Treat that section with caution |
+| Verified | The quote appears word for word in the opinion |
+| Close match | Nearly identical (≥90%), usually a formatting or OCR difference |
+| Too short | Under 6 words, too fragmentary to support the point |
+| Not found | The quote isn't in the opinion. Treat that section with caution |
 
 ## Features
 
